@@ -1,0 +1,8 @@
+services:
+  time-attack-simple:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      CLIENT_ORIGIN: ${CLIENT_ORIGIN:-http://localhost:5173}
+    restart: unless-stopped
